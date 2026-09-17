@@ -20,7 +20,13 @@ Requires Royalty, for the low shield.
 | `1.6/Languages/` | Keyed strings in nine languages |
 
 `About/LoadFolders.xml` declares a `1.6-CE` folder for Combat Extended
-compatibility. That folder does not exist yet.
+compatibility, but it has no effect. RimWorld reads `LoadFolders.xml` from the
+mod root, not from `About/` (`Verse.ModMetaData.Init` resolves it against
+`RootDir.FullName`), so the file is never opened. The `1.6-CE` folder does not
+exist either, and `1.6/Patches/CE_IntersectionPoint_Patch.cs` therefore loads
+whether or not Combat Extended is present. That is harmless: the patch resolves
+its target with `AccessTools.Method`, returns early when the lookup comes back
+null, and wraps the whole thing in a try/catch. Without CE it does nothing.
 
 ## Building
 
