@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>LSP_WorkGiver_TriggerLowShieldPopper</defName>
+    <label>trigger low-shield popper</label>
+    <giverClass>LowShieldPopper.WorkGiver_TriggerLowShieldPopper</giverClass>
+    <workType>BasicWorker</workType>
+    <priorityInType>50</priorityInType>
+    <verb>trigger</verb>
+    <gerund>triggering</gerund>
+    <scanThings>true</scanThings>
+    <emergency>true</emergency>
+  </WorkGiverDef>
+</Defs>
+
+

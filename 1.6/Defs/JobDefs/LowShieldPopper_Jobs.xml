@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <JobDef>
+    <defName>LSP_TriggerLowShieldPopper</defName>
+    <driverClass>LowShieldPopper.JobDriver_TriggerPopper</driverClass>
+    <reportString>triggering popper.</reportString>
+    <checkOverrideOnDamage>Never</checkOverrideOnDamage>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+</Defs>
+
+

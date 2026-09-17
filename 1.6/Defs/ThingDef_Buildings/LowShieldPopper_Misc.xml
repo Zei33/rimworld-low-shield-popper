@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- No need to inject a Designator_Build; ThingDef's designationCategory handles it. -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>LSP_LowShieldPopperGroup</defName>
+    <label>low-shield popper</label>
+  </DesignatorDropdownGroupDef>
+
+  <!-- Keep group def for dropdown grouping; building references it via designatorDropdown. -->
+
+</Defs>
+
+

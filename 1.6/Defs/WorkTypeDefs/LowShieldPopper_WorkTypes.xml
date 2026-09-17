@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- Ensure we piggy-back on BasicWorker rather than adding a new work type -->
+</Defs>
+
+

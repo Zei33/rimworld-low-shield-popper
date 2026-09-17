@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Mod Template</name>
+  <name>Low Shield Popper</name>
   <author>Zei33</author>
   <modVersion>1.0.0</modVersion>
-  <packageId>Zei33.ModTemplate</packageId>
-  <description>A template for creating Rimworld mods.</description>
+  <packageId>Zei33.LowShieldPopper</packageId>
+  <description>A stationary popper similar to firefoam popper, that deploys a single use low shield instead. Detects incoming doomsday rocket and triple rocket launcher projectiles, and automatically deploys the low shield before they hit.</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
@@ -14,6 +14,10 @@
       <displayName>Harmony</displayName>
       <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
       <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Royalty</packageId>
+      <displayName>Royalty</displayName>
     </li>
   </modDependencies>
   <loadAfter />

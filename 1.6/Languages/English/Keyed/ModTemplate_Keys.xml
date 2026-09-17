@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-
+  <LSP_Command_TriggerNow_Label>Trigger now</LSP_Command_TriggerNow_Label>
+  <LSP_Command_TriggerNow_Desc>Manually deploy the low-shield immediately.</LSP_Command_TriggerNow_Desc>
+  <LSP_Float_TriggerNow>Trigger low-shield popper</LSP_Float_TriggerNow>
+  <LSP_Message_RoyaltyRequired>Royalty DLC is required to deploy projectile-intercepting shields.</LSP_Message_RoyaltyRequired>
 </LanguageData>

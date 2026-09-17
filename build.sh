@@ -3,16 +3,23 @@ set -e
 
 export FrameworkPathOverride=/opt/homebrew/opt/mono/lib/mono/4.7.2-api
 
+if [ -z "${RimWorldDir}" ]; then
+  echo "RimWorldDir is not set. Export it to your RimWorld install before building." >&2
+  exit 1
+fi
+
 rm -Rf release
-dotnet build rimworld-mod-template.sln -c Release
+dotnet build rimworld-low-shield-popper.sln -c Release
 mkdir -p release
 
 cp -r About release/About
 cp -r 1.6 release
-rm release/1.6/Assemblies/net472/Unity*
-rm release/1.6/Assemblies/net472/Assembly*
-rm release/1.6/Libraries/0Harmony.dll
 
-rm -Rf "${RimWorldDir}/Mods/ModTemplate"
-cp -r release "${RimWorldDir}/Mods/ModTemplate"
+# Ship only our own assembly. Anything else in here is a build artefact or a
+# game assembly that RimWorld already has loaded, and shipping it breaks mods.
+find release/1.6/Assemblies/net472 -type f ! -name 'LowShieldPopper.dll' -delete
+rm -f release/1.6/Libraries/0Harmony.dll
+
+rm -Rf "${RimWorldDir}/Mods/LowShieldPopper"
+cp -r release "${RimWorldDir}/Mods/LowShieldPopper"
 rm -Rf release

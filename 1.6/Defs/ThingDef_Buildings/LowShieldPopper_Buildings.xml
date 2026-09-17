@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <!-- Low-shield Popper building -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>LSP_LowShieldPopper</defName>
+    <label>low-shield popper</label>
+    <description>A single-use device that rapidly deploys a ground-projectile shield to block dangerous incoming rockets. Triggers automatically when a qualifying projectile is predicted to impact nearby, or can be triggered manually.</description>
+    <category>Building</category>
+    <thingClass>LowShieldPopper.Building_LowShieldPopper</thingClass>
+    <graphicData>
+      <texPath>Things/Building/LowShieldPopper</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <altitudeLayer>Item</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <filthLeaving>Filth_RubbleBuilding</filthLeaving>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MaxHitPoints>3000</MaxHitPoints>
+      <WorkToBuild>3500</WorkToBuild>
+      <Flammability>0.3</Flammability>
+    </statBases>
+    <costList>
+      <Steel>75</Steel>
+	  <Plasteel>50</Plasteel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+      <!-- Use Royalty's low-shield pack item; guard with Royalty DLC -->
+      <Apparel_PackBroadshield MayRequire="Ludeon.RimWorld.Royalty">1</Apparel_PackBroadshield>
+    </costList>
+    <designationCategory>Security</designationCategory>
+    <uiIconPath>Things/Building/LowShieldPopper</uiIconPath>
+    <designatorDropdown>LSP_LowShieldPopperGroup</designatorDropdown>
+    <placeWorkers>
+      <li>LowShieldPopper.PlaceWorker_ShowShieldRadius</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Flickable" />
+    </comps>
+    <building>
+      <isTargetable>false</isTargetable>
+      <ai_neverTrashThis>true</ai_neverTrashThis>
+      <isInert>true</isInert>
+    </building>
+  </ThingDef>
+</Defs>
+
+
