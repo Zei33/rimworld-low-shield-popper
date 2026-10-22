@@ -7,6 +7,7 @@
   <description>A stationary popper similar to firefoam popper, that deploys a single use low shield instead. Detects incoming doomsday rocket and triple rocket launcher projectiles, and automatically deploys the low shield before they hit.</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>
